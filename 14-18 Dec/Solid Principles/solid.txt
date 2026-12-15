@@ -1,0 +1,55 @@
+SOLID is a set of five object-oriented design principles for organizing code so it’s easier to understand, test, and change. Each letter stands for one principle:
+
+S — Single Responsibility: A class should have one main responsibility.
+
+O — Open/Closed: Design code so you can extend its behavior without having to rewrite the parts that already work.
+
+L — Liskov Substitution: A subtype should work wherever its parent type is expected, without breaking the behavior that callers rely on.
+
+I — Interface Segregation: Give callers focused interfaces so they don’t have to depend on methods they don’t need.
+
+D — Dependency Inversion: High-level logic should depend on what a component can do, rather than on a specific implementation. 
+
+The common goal is to keep the impact of a change small. SOLID principles are guidelines for doing that, not rules you must apply everywhere.
+
+
+1: Single Responsibility Principle (SRP)
+The Single Responsibility Principle (SRP) states that a class should have only one responsibility and one reason to change. Separating responsibilities makes software easier to maintain and modify.
+
+Each class should focus on one specific responsibility.
+Changes in one responsibility should not affect unrelated functionality.
+
+
+2: Open/Closed Principle (OCP)
+It states that software entities, such as classes, modules and functions, should be open for extension but closed for modification.
+Open for extension: Allows new functionality to be added.
+Closed for modification: Avoids unnecessary changes to existing, tested code.
+
+3: Liskov Substitution Principle (LSP)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

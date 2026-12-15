@@ -2,4 +2,4 @@ SOLID principles
 OOPS( Encapsulation, Inheritance ,Abstraction, Polymorphism)
 Constructor and its usage 
 this and super keyword with examples
-Exception Handling ( this includes how to create and use custom exception class) .
+Exception Handling ( this includes how to create and use custom exception class).
