@@ -1,0 +1,11 @@
+SOLID principles Questions:
+1)Are solid principles rules?
+2)Are these principles applicable to every language?
+3)What problem occurs when we change the existing class to introduce new functionality?
+4)So a program can compile and work fine and still violate SOLID principles?
+5)Difference between dependency injection and dependency inversion?
+6)What are high level and low level class?
+7)how to identify the violation of these principles?
+8)What are tight and loose coupling?
+9)what happens when high level class directly an object of low level class using new keyword?
+10)what does depending on abstraction means?
