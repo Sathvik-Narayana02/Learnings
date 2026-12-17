@@ -1,0 +1,58 @@
+this: the this keyword (often called a reference variable or pointer) refers to the current object instance whose method or constructor is being executed.
+It is commonly used in constructors to distinguish instance variables from parameters with the same name.
+
+Constructor:
+A constructor is a special member of a Java class that is automatically called when an object is created. Its main purpose is to initialize the object's data members (variables).
+
+1. Constructor name must be exactly the same as the class name.
+2. A constructor does not have a return type, not even void.
+3. It is automatically called when an object is created.
+4. Constructors can accept parameters.
+5. Constructors can be overloaded.
+6. Constructors are not inherited by child classes.
+Can be public, private, protected or package-private.
+
+
+Constructor Overloading:
+Constructor overloading means having multiple constructors in the same class, but with different parameters.
+One class can have more than one constructor.
+Each constructor must have a different parameter list.
+Java automatically decides which constructor to call based on the arguments passed when creating an object.
+
+Constructors can be overloaded by changing:
+Number of parameters
+Types of parameters
+Order of parameters
+
+Types of constructors:
+1) Default constructor
+Definition: A default constructor is a constructor automatically provided by the Java compiler when you do not declare any constructor in your class.
+If you create any constructor yourself, Java will no longer automatically provide the default constructor.
+int default value is 0.
+string default value is null.
+
+
+2)No-argument constructor
+Definition: A no-argument constructor is a constructor explicitly written by the programmer that accepts no parameters.
+Eg:
+Student() {
+    id = 101;
+    name = "Rahul";
+}
+
+
+3) Parameterized constructor
+Definition: A parameterized constructor is a constructor that accepts parameters to initialize an object's variables with specific values.
+
+4)Copy constructor
+A copy constructor is a programmer-defined constructor that accepts another object of the same class and copies its values into a new object.
+
+
+Constructor Chaining:
+Constructor chaining is the process of calling one constructor from another constructor to initialize an object.
+In Java, constructor chaining happens in two ways:
+1. Using this() – calls another constructor within the same class.
+2. Using super() – calls a constructor of the immediate parent class.
+
+
+
