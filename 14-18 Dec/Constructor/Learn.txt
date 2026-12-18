@@ -1,5 +1,11 @@
 this: the this keyword (often called a reference variable or pointer) refers to the current object instance whose method or constructor is being executed.
 It is commonly used in constructors to distinguish instance variables from parameters with the same name.
+this() is used for constructor chaining, where one constructor calls another constructor in the same class.
+1. this can be used in instance methods and constructors.
+2. this cannot be used directly inside a static method.
+3. this() must be the first statement in a constructor.
+4. this refers to the current object, not a new object.
+5. this cannot be used as a reference to a different object.
 
 Constructor:
 A constructor is a special member of a Java class that is automatically called when an object is created. Its main purpose is to initialize the object's data members (variables).
