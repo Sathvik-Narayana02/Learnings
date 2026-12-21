@@ -1,0 +1,65 @@
+SOLID principles Questions:
+
+1)Are solid principles rules?
+2)Are these principles applicable to every language?
+3)What problem occurs when we change the existing class to introduce new functionality?
+4)So a program can compile and work fine and still violate SOLID principles?
+5)Difference between dependency injection and dependency inversion?
+6)What are high level and low level class?
+7)how to identify the violation of these principles?
+8)What are tight and loose coupling?
+9)what happens when high level class directly an object of low level class using new keyword?
+10)what does depending on abstraction means?
+
+
+Constructor Questions:
+1)what is a constructor and why is it needed?
+2)Diff types of constructors?
+3)What is constructor overloading?
+4)Difference between default and no-argument constructor?
+5)Can constructors be overridden?
+6)Why this or super must be the first statement?
+7)an we use this and super in the same constructor?
+8)how this and super work in constructors?
+9)What is constructor chaining?
+10)What is copy constructor?
+
+
+OOPS Questions:
+1)What is OOPS and why do we use it?
+2)What is the difference between instance variables,local variables,and static variables?
+What happens when we declare a variable as static?
+What is the difference between static and instance methods?
+What are access modifiers, and why are they needed?
+What are the 4 pillars of OOPS?
+Why does Java not support multiple inheritance through classes?
+What is method overriding and overloading?
+What is the difference between compile-time and runtime polymorphism?
+What is dynamic method dispatch?
+What is the difference between an abstract class and a concrete class?
+Why can't we create an object of an abstract class?
+in abstract classes we have constructor but it cant create object then what is the use of constructor
+What is an interface, and why do we use it?
+Can we create an object of an interface?
+What is the difference between an abstract class and an interface?
+What is a functional interface?
+What is a lambda expression?
+
+
+
+Exception Questions:
+What is an exception,and why does it occur?
+What is the difference between an error and an exception?
+What is the difference between compile-time errors and runtime exceptions?
+Explain the Java exception hierarchy
+What is the difference between Throwable, Exception, and Error?
+What are checked and unchecked exceptions?
+What are try,catch?
+What does finally block do?
+What happens if an exception occurs inside the finally block?
+What is the difference between final, finally, and finalize()?
+What is the difference between throw and throws?
+What is a custom exception?
+Why do we use super(message) in a custom exception constructor?
+
+

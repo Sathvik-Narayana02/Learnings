@@ -1,0 +1,258 @@
+OOPS:
+Object-Oriented Programming (OOP) is a programming paradigm that organizes software around objects rather than just functions and procedures. Objects contain data (variables) and behavior (methods).
+In Java, OOP is primarily based on four pillars:
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+
+Class:
+A class in Java is a user-defined blueprint or template that defines the properties (variables) and behaviors (methods) that its objects will have.
+a class describes what an object should contain and what it should do.
+
+Object:
+An object is an instance of a class. It represents a specific entity with its own state (data) and behavior (methods).
+
+Car car1 = new Car();
+Car	     Class name / reference type
+car1	 Reference variable
+new	     Creates a new object
+Car()	 Constructor invocation
+
+
+Instance Variables:
+Instance variables are variables declared inside a class but outside any method, constructor, or block. Each object gets its own separate copy of these variables.
+
+Local Variables
+Local variables are variables declared inside a method, constructor, or block. They can only be accessed within the scope in which they are declared.
+
+Static Variables
+A static variable is a class-level variable declared using the static keyword. Only one shared copy exists for the class, regardless of how many objects are created.
+
+Instance Methods
+An instance method is a non-static method that belongs to an object. It can directly access both instance variables and static variables.
+
+Static Methods
+A static method is a method declared using the static keyword. It belongs to the class rather than an individual object.
+
+Static blocks:
+A static block is a block of code declared using the static keyword. It executes automatically when the JVM initializes the class
+static {
+    // Initialization code
+}
+
+Static methods cannot be overridden like instance methods. If a child class declares a static method with the same signature as a parent class, it is called method hiding.
+
+class Parent {
+
+    static void display() {
+        System.out.println("Parent static method");
+    }
+}
+
+class Child extends Parent {
+
+    static void display() {
+        System.out.println("Child static method");
+    }
+
+    public static void main(String[] args) {
+
+        Parent.display();
+        Child.display();
+    }
+}
+
+
+Access Modifiers:Access modifiers are keywords in Java that define the visibility and accessibility of classes, variables, methods, and constructors.
+
+Types of Access Modifiers:
+
+public: Accessible from anywhere.
+protected: Accessible within the same package and by subclasses in other packages.
+default: Accessible only within the same package. It is used when no access modifier is specified.
+private: Accessible only within the same class.
+
+
+
+OOPS:
+
+Encapsulation:
+
+It is an OOP concept of binding data (variables) and methods into a single unit (class) and restricting direct access to the data using access modifiers.
+
+Data Hiding: Data hiding means restricting direct access to class variables, usually by declaring them private.
+Getters: Methods used to retrieve the values of private variables.
+Setters: Methods used to modify the values of private variables.
+
+Data Validation: Encapsulation allows us to validate data before modifying variables, preventing invalid values from being assigned.
+Advantages: Data security, controlled access, data validation, and better maintainability.
+Read-only Property: A variable that can only be accessed through a getter and cannot be modified from outside the class.
+Write-only Property: A variable that can be modified through a setter but cannot be retrieved through a getter.
+
+
+Inheritance:
+
+Inheritance is an OOP concept in which one class acquires the properties (variables) and behaviors (methods) of another class. It allows code reusability and establishes a parent-child relationship between classes.
+
+Parent Class (Superclass): The class whose properties and methods are inherited by another class.
+Child Class (Subclass): The class that inherits properties and methods from another class.
+extends Keyword: Used by a class to inherit another class.
+
+Code Reusability: Inheritance allows child classes to reuse the existing code of parent classes without rewriting it.Method Overriding: When a child class provides its own implementation of a method already defined in the parent class.
+
+Types of Inheritance in Java:
+Single Inheritance: One child class inherits from one parent class.
+Multilevel Inheritance: A class inherits from a child class, forming a chain of inheritance.
+Hierarchical Inheritance: Multiple child classes inherit from the same parent class.
+Multiple Inheritance: A class inheriting from multiple classes. Java does not support this through classes, but it can be achieved using interfaces.
+
+Java supports single, multilevel, and hierarchical class inheritance.
+
+Inheritance Rules:
+- Java classes use the `extends` keyword for class inheritance.
+- A class can directly extend only one class.
+- Private members cannot be accessed directly by child classes.
+- Constructors are not inherited.
+- Constructors of parent classes execute before child class constructors.
+- Static members can be accessed through a child class, subject to access rules.
+- A child class can override an inherited instance method if the method permits overriding.
+- The `final` keyword prevents a class from being inherited.
+
+
+Polymorphism:
+
+Polymorphism is an OOP concept that allows one object or method to take multiple forms. It enables the same method or reference to behave differently depending on the context.
+
+Types of Polymorphism:
+
+Compile-time Polymorphism: Achieved through method overloading, where multiple methods have the same name but different parameter lists. The method call is resolved by the compiler.
+
+Method Overloading: Defining multiple methods with the same name but different parameter lists within a class.
+The parameters can differ by:
+- Number of parameters.
+- Type of parameters.
+- Order of parameter types.
+
+Runtime Polymorphism: Achieved through method overriding, where a child class provides its own implementation of a parent class method. The method to execute is determined at runtime.
+
+Method Overriding: When a child class provides its own implementation of an inherited method with the same signature.
+
+Method Overriding Rules:
+- The method must have the same name and parameter list.
+- The return type must be the same or covariant.
+- The overriding method cannot reduce the visibility of the inherited method.
+- `private` methods cannot be overridden.
+- `final` methods cannot be overridden.
+- Static methods are hidden, not overridden.
+- Constructors cannot be overridden.
+- The `@Override` annotation helps the compiler verify that a method is actually overriding a parent method.
+
+Dynamic Method Dispatch: The process in which an overridden method is selected at runtime based on the actual object type.
+
+
+
+Abstraction:
+
+Abstract Classes:
+Abstraction is an OOP principle that hides implementation details and exposes only essential functionality.
+It can be achieved using abstract classes and interfaces.
+An abstract class is a class declared using the abstract keyword that cannot be instantiated directly. It is designed to act as a base class for other classes.
+An abstract class can contain both abstract methods (without a body) and concrete methods (with a body).
+
+Abstract method: A method declared without a method body. Its implementation must be provided by a concrete subclass.
+Concrete method: A method that has a method body and provides an implementation.
+
+Rules of abstract classes
+1. An abstract class cannot be instantiated directly.
+2. It can contain abstract and concrete methods.
+3. It can contain instance variables and static variables.
+4. It can have constructors.
+5. It can contain static methods.
+6. It can extend another class and implement interfaces.
+7. A subclass must implement all inherited abstract methods unless it is also abstract.
+8. An abstract class can exist without any abstract methods.
+
+
+Feature	                                        Abstract class	                                        Interface
+Declaration	                                     abstract class	                                        interface
+Object creation	                                Cannot instantiate directly	                            Cannot instantiate directly
+Constructors	                                Allowed	                                                Not allowed
+Instance variables                          	Allowed	                                    Not allowed as ordinary instance fields
+Constants	                                    Allowed	                                    Fields are implicitly public static final
+Abstract methods                            	Allowed	                                                    Allowed
+Concrete methods                            	Allowed	                           Default, static and private methods can have bodies
+Inheritance                                 	A class can extend one class	             A class can implement multiple interfaces
+Purpose	                                       Shared state and behaviour	                Define a behaviour contract
+
+Abstract Class vs Interface
+An abstract class is mainly used to provide shared state and behaviour to related classes.
+An interface defines a contract that implementing classes must follow.
+A class can extend only one class but can implement multiple interfaces.
+An abstract class can have constructors and instance variables. An interface cannot have constructors or ordinary instance fields.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Interface:
+An interface in Java is a blueprint that defines a set of behaviours that a class must implement. It specifies what a class should do, without necessarily defining how it should do it.
+An interface is declared using the interface keyword. A class uses implements to implement an interface.
+
+interface InterfaceName {
+    void methodName();
+}
+
+class ClassName implements InterfaceName {
+    public void methodName() {
+        // Implementation
+    }
+}
+
+Important points:
+- An interface cannot be instantiated directly.
+- A class implements an interface using implements.
+- The implementing class must implement all inherited abstract methods, unless the class itself is abstract.
+- Interface abstract methods are implicitly public abstract.
+- Interface variables are implicitly public static final.
+- A class can implement multiple interfaces.
+
+Interface extending another interface
+An interface can inherit the methods of another interface using the extends keyword.
+Unlike classes, an interface can extend multiple interfaces.
+
+Multiple interface inheritance
+An interface can extend multiple interfaces.
+
+Default method conflict
+A default method conflict occurs when a class implements two interfaces that contain default methods with the same signature.
+
+Functional interface
+A functional interface is an interface that contains exactly one abstract method.
+It can have multiple default and static methods, but only one abstract method.
+It is commonly used with lambda expressions.
+
+
+
+
+
+
