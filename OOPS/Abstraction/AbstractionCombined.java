@@ -1,31 +1,22 @@
-package Abstraction;
+package abstraction;
 
 interface Payable {
     double calculatePayment();
 }
 
-abstract class Employee {
-
-    String name;
-
-    Employee(String name) {
-        this.name = name;
-    }
-
-    void displayName() {
-        System.out.println("Employee: " + name);
-    }
-}
-
 class FullTimeEmployee extends Employee implements Payable {
-
     double salary;
-
     FullTimeEmployee(String name, double salary) {
         super(name);
         this.salary = salary;
     }
 
+    @Override
+    void work() {
+        System.out.println(name + " is working full-time");
+    }
+
+    @Override
     public double calculatePayment() {
         return salary;
     }
@@ -33,14 +24,9 @@ class FullTimeEmployee extends Employee implements Payable {
 
 public class AbstractionCombined {
     public static void main(String[] args) {
-
-        FullTimeEmployee employee =
-            new FullTimeEmployee("Rahul", 40000);
-
-        employee.displayName();
-
-        System.out.println(
-            "Payment: " + employee.calculatePayment()
-        );
+        FullTimeEmployee employee = new FullTimeEmployee("Rahul", 40000);
+        employee.work();
+        System.out.println("Employee: " + employee.name);
+        System.out.println("Payment: " + employee.calculatePayment());
     }
 }

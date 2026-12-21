@@ -1,4 +1,4 @@
-package Abstraction;
+package abstraction;
 
 interface Payment {
     void pay(double amount);

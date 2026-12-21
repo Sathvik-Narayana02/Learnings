@@ -1,4 +1,4 @@
-package Encapsulation;
+package encapsulation;
 class User {
     private String username;
     private String password;

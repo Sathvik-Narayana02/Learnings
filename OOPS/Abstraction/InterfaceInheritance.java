@@ -1,4 +1,4 @@
-package Abstraction;
+package abstraction;
 
 interface Vehicle {
     void start();

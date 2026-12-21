@@ -1,4 +1,4 @@
-package Encapsulation;
+package encapsulation;
 class Student {
     private int age;
 

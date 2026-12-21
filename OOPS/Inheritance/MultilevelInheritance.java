@@ -1,32 +1,53 @@
-package Inheritance;
+package inheritance;
 
+class User {
+    int userId;
+    String userName;
 
-class LivingBeing {
-    void breathe() {
-        System.out.println("Breathing");
+    void displayUserDetails() {
+        System.out.println("User ID: " + userId);
+        System.out.println("User Name: " + userName);
     }
 }
 
-class AnimalType extends LivingBeing {
-    void eat() {
-        System.out.println("Eating");
+class Customer extends User {
+    String deliveryAddress;
+
+    void placeOrder() {
+        System.out.println("Order placed successfully!");
+        System.out.println("Delivery Address: " + deliveryAddress);
     }
 }
 
-class Cat extends AnimalType {
-    void meow() {
-        System.out.println("Meowing");
+class PremiumCustomer extends Customer {
+    double discountPercentage;
+
+    void applyDiscount(double orderAmount) {
+        double discount = orderAmount * discountPercentage / 100;
+        double finalAmount = orderAmount - discount;
+        System.out.println("Original Amount: " + orderAmount);
+        System.out.println("Discount: " + discount);
+        System.out.println("Final Amount: " + finalAmount);
     }
 }
 
 public class MultilevelInheritance {
+
     public static void main(String[] args) {
+        PremiumCustomer customer = new PremiumCustomer();
 
-        Cat cat = new Cat();
+        // User details
+        customer.userId = 101;
+        customer.userName = "Sathvik";
 
-        cat.breathe();
-        cat.eat();
-        cat.meow();
+        // Customer details
+        customer.deliveryAddress = "Hyderabad";
+
+        // Premium customer details
+        customer.discountPercentage = 10;
+
+        customer.displayUserDetails();
+        customer.placeOrder();
+        customer.applyDiscount(1000);
     }
 }
-

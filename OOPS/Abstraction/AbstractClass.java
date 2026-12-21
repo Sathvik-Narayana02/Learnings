@@ -1,4 +1,4 @@
-package Abstraction;
+package abstraction;
 
 abstract class Shape {
 

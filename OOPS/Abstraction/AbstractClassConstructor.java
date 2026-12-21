@@ -1,24 +1,12 @@
-package Abstraction;
-
-abstract class Employee {
-
-    String name;
-
-    Employee(String name) {
-        this.name = name;
-        System.out.println("Employee constructor called");
-    }
-
-    abstract void work();
-}
+package abstraction;
 
 class Developer extends Employee {
-
     Developer(String name) {
         super(name);
         System.out.println("Developer constructor called");
     }
 
+    @Override
     void work() {
         System.out.println(name + " is writing code");
     }
@@ -26,7 +14,6 @@ class Developer extends Employee {
 
 public class AbstractClassConstructor {
     public static void main(String[] args) {
-
         Developer developer = new Developer("Rahul");
         developer.work();
     }

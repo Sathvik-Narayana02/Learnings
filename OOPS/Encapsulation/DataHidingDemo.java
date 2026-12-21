@@ -1,4 +1,4 @@
-package Encapsulation;
+package encapsulation;
 class BankAccount {
     private double balance = 5000;
 

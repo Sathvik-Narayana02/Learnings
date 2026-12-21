@@ -1,27 +1,26 @@
-package Inheritance;
-class Animal {
-    void eat() {
-        System.out.println("Animal is eating");
+package inheritance;
+
+class Payment {
+    void validatePayment() {
+        System.out.println("Validating payment details...");
     }
 
-    void sleep() {
-        System.out.println("Animal is sleeping");
+    void generateReceipt() {
+        System.out.println("Payment receipt generated.");
     }
 }
 
-class Dog extends Animal {
-    void bark() {
-        System.out.println("Dog is barking");
+class UPIPayment extends Payment {
+    void makeUPIPayment() {
+        System.out.println("Payment completed using UPI.");
     }
 }
 
 public class SingleInheritanceDemo {
     public static void main(String[] args) {
-
-        Dog dog = new Dog();
-
-        dog.eat();    // Inherited method
-        dog.sleep();  // Inherited method
-        dog.bark();   // Child class method
+        UPIPayment payment = new UPIPayment();
+        payment.validatePayment();  // Inherited method
+        payment.generateReceipt();  // Inherited method
+        payment.makeUPIPayment();   // Child class method
     }
 }

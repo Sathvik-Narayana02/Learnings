@@ -1,18 +1,19 @@
-package Abstraction;
+package abstraction;
 
-interface Animal {
-    void makeSound();
+interface PaymentMethod {
+    void makePayment();
 }
 
-class Dog implements Animal {
-    public void makeSound() {
-        System.out.println("Dog barks");
+class UPIPayment implements PaymentMethod {
+    @Override
+    public void makePayment() {
+        System.out.println("Payment completed using UPI");
     }
 }
 
 public class InterfaceBasicsDemo {
     public static void main(String[] args) {
-        Dog dog = new Dog();
-        dog.makeSound();
+        UPIPayment payment = new UPIPayment();
+        payment.makePayment();
     }
 }
